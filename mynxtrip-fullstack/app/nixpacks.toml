@@ -1,0 +1,9 @@
+[phases.build]
+cmds = [
+  "npm install",
+  "npm run build",
+  "npx tsx db/seed.ts || true"
+]
+
+[start]
+cmd = "npm start"
